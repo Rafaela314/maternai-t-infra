@@ -1,1 +1,14 @@
+# Terraform plugin cache (providers are downloaded by `terraform init`)
 .terraform/
+
+# State — sensitive; use a remote backend for shared environments
+*.tfstate
+*.tfstate.*
+
+crash.log
+crash.*.log
+
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
